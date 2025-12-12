@@ -11,7 +11,7 @@ Prerequisites
 Clone
 
 ```sh
-git remote add origin git@github.com:dessHub/honoris.git
+git clone git@github.com:dessHub/honoris.git
 cd honoris
 ```
 
