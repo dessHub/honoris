@@ -1,0 +1,143 @@
+[
+  {
+    "id": "living-1",
+    "houseId": "house-1",
+    "name": "Living Room",
+    "description": "Spacious living area with garden view.",
+    "dimensions": "5.0m x 4.0m",
+    "images": ["/images/living-room-1.jpg"],
+    "polygon": [
+      [10, 10],
+      [190, 10],
+      [190, 110],
+      [10, 110]
+    ]
+  },
+  {
+    "id": "kitchen-1",
+    "houseId": "house-1",
+    "name": "Kitchen",
+    "description": "Open-plan kitchen with island countertop.",
+    "dimensions": "4.0m x 3.0m",
+    "images": ["/images/kitchen-1.jpg"],
+    "polygon": [
+      [200, 10],
+      [350, 10],
+      [350, 110],
+      [200, 110]
+    ]
+  },
+  {
+    "id": "bed1-1",
+    "houseId": "house-1",
+    "name": "Master Bedroom",
+    "description": "Master bedroom with ensuite bathroom.",
+    "dimensions": "4.0m x 3.5m",
+    "images": ["/images/bed-1.jpg"],
+    "polygon": [
+      [10, 120],
+      [190, 120],
+      [190, 240],
+      [10, 240]
+    ]
+  },
+  {
+    "id": "bed2-1",
+    "houseId": "house-1",
+    "name": "Bedroom 2",
+    "description": "Secondary bedroom facing the garden.",
+    "dimensions": "3.0m x 3.0m",
+    "images": ["/images/bedroom.jpg"],
+    "polygon": [
+      [200, 120],
+      [350, 120],
+      [350, 180],
+      [200, 180]
+    ]
+  },
+  {
+    "id": "bath-1",
+    "houseId": "house-1",
+    "name": "Bathroom",
+    "description": "Family bathroom with bathtub and shower.",
+    "dimensions": "2.5m x 2.0m",
+    "images": ["/images/bathroom-1.jpg"],
+    "polygon": [
+      [200, 185],
+      [350, 185],
+      [350, 240],
+      [200, 240]
+    ]
+  },
+
+  {
+    "id": "living-2",
+    "houseId": "house-2",
+    "name": "Living Room",
+    "description": "Modern living area with skyline view.",
+    "dimensions": "4.5m x 4.0m",
+    "images": ["/images/living-room-2.jpg"],
+    "polygon": [
+      [10, 10],
+      [200, 10],
+      [200, 120],
+      [10, 120]
+    ]
+  },
+  {
+    "id": "kitchen-2",
+    "houseId": "house-2",
+    "name": "Kitchen",
+    "description": "Fully fitted modern kitchen with breakfast bar.",
+    "dimensions": "3.0m x 2.5m",
+    "images": ["/images/kitchen-2.jpg"],
+    "polygon": [
+      [210, 10],
+      [350, 10],
+      [350, 70],
+      [210, 70]
+    ]
+  },
+  {
+    "id": "bed1-2",
+    "houseId": "house-2",
+    "name": "Bedroom",
+    "description": "Bright bedroom with built-in wardrobes.",
+    "dimensions": "3.5m x 3.0m",
+    "images": ["/images/bedroom.jpg"],
+    "polygon": [
+      [10, 130],
+      [200, 130],
+      [200, 230],
+      [10, 230]
+    ]
+  },
+  {
+    "id": "bath-2",
+    "houseId": "house-2",
+    "name": "Bathroom",
+    "description": "Modern bathroom with walk-in shower.",
+    "dimensions": "2.2m x 2.0m",
+    "images": ["/images/bathroom-1.jpg"],
+    "polygon": [
+      [210, 80],
+      [350, 80],
+      [350, 130],
+      [210, 130]
+    ]
+  },
+  {
+    "id": "balcony-2",
+    "houseId": "house-2",
+    "name": "Balcony",
+    "description": "Outdoor balcony with city skyline views.",
+    "dimensions": "4.0m x 1.5m",
+    "images": ["/images/balcony.jpg"],
+    "polygon": [
+      [210, 140],
+      [350, 140],
+      [350, 200],
+      [210, 200]
+    ]
+  }
+]

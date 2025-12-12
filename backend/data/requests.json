@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kRSzR3DCn",
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "phone": "1234567890",
+    "preferredDate": "2025-06-20",
+    "roomId": "living",
+    "message": "We'd like an evening slot if possible.",
+    "createdAt": "2025-12-06T20:36:59.112Z"
+  },
+  {
+    "id": "43KX5cwdD",
+    "name": "KIPNGETICH KORIR",
+    "email": "desshub95@gmail.com",
+    "phone": "+254792746432",
+    "preferredDate": "2025-12-18",
+    "roomId": "kitchen",
+    "message": "kjk",
+    "createdAt": "2025-12-06T20:50:34.436Z"
+  },
+  {
+    "id": "6pWgsG7Nb",
+    "name": "KIPNGETICH KORIR",
+    "email": "desshub95@gmail.com",
+    "phone": "+254792746432",
+    "preferredDate": "2025-12-10",
+    "roomId": "living-1",
+    "message": "erere",
+    "createdAt": "2025-12-12T19:41:08.995Z"
+  }
+]

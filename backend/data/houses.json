@@ -1,0 +1,18 @@
+[
+  {
+    "id": "house-1",
+    "title": "Sunny 2-Bedroom Bungalow",
+    "address": "12 Riverside Lane",
+    "price": 280000,
+    "summary": "A bright single-storey home.",
+    "thumbnail": "/images/exterior.jpg"
+  },
+  {
+    "id": "house-2",
+    "title": "Modern Apartment",
+    "address": "45 Downtown Avenue",
+    "price": 350000,
+    "summary": "2-bedroom apartment with skyline views.",
+    "thumbnail": "/images/exterior-1.jpg"
+  }
+]

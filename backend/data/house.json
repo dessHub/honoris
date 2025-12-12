@@ -1,0 +1,16 @@
+{
+  "id": "house-1",
+  "title": "Sunny 3-Bedroom Bungalow",
+  "price": 280000,
+  "currency": "USD",
+  "address": "12 Riverside Lane, Greenfield",
+  "summary": "A bright single-storey home with open-plan living, a modern kitchen, and a private garden.",
+  "images": ["/images/house-1-1.jpg", "/images/house-1-2.jpg"],
+  "features": [
+    "3 bedrooms",
+    "2 bathrooms",
+    "Open plan kitchen & living area",
+    "Single garage",
+    "Private back garden"
+  ]
+}
